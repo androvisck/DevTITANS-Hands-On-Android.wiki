@@ -1,7 +1,7 @@
 # Welcome to the DevTITANS-Hands-On-Android wiki!
 
 ## Sumário
-* [1. Baixar o Repositório e Instalar o Android Studio](wiki/1.-Baixar-o-Repositório-e-Instalar-o-Android-Studio)
+* [1 - Baixar o Repositório e Instalar o Android Studio](wiki/1---Baixar-o-Repositório-e-Instalar-o-Android-Studio)
 * [2.1 ‐ Login Screen Composable](wiki/2.1-‐-Login-Screen-Composable)
 * [2.2 ‐ LoginScreen ViewModel](wiki/2.2-‐-LoginScreen-ViewModel)
 * [2.1 ‐ Login Screen Composable](wiki/2.1-‐-Login-Screen-Composable)
