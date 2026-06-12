@@ -62,8 +62,3 @@ Estude os seguintes conceitos para o desenvolvimento da aplicação:
 ### Instruções para TODOS os Integrantes da Equipe
 1. Lembre-se de usar o **token** que você criou no *Laboratório 1 - 11* ([Acessar Moodle DevTITANS](https://devtitans.icomp.ufam.edu.br/moodle/mod/lti/view.php?id=320)).
 2. Faça o `clone` do fork do repositório inicial (que está no GitHub do líder da equipe).
-
----
-
-## Distribuição das Equipes na Sala
-*(Espaço reservado para mapeamento ou organização das mesas na sala de aula)*
