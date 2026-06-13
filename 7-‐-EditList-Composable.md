@@ -1,7 +1,6 @@
 Tela de Cadastro e Edição de Senhas
 
 Este documento descreve a atividade de desenvolvimento da tela responsável por receber dados para inserção de uma nova senha ou edição de uma senha já existente utilizando Jetpack Compose.
----
 
 Responsável: Daniele Greice
 
